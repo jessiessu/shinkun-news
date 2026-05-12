@@ -7,7 +7,7 @@ import { defineConfig, fontProviders } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://jessiessu.github.io',
-	base: '/my-news',
+	base: '/shinkun-news',
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{
